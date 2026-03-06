@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+ollama
+transformers
+sentence-transformers
+scikit-learn
+streamlit
+pydantic
+torch
+plotly
