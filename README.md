@@ -2,9 +2,9 @@
 
 A modular AI system designed for vertical storytelling. This engine takes a short story concept and automatically decomposes, analyzes, and optimizes it into a structured, episodic series. Finally, it synthesizes the optimized script into a multi-voice podcast audio file.
 
-### DEMO VIDEO : https://drive.google.com/file/d/1tiIy1CLnTeaA4_l5meTGPxDv4mjmsRoa/view?usp=sharing
+## [DEMO VIDEO](https://drive.google.com/file/d/1tiIy1CLnTeaA4_l5meTGPxDv4mjmsRoa/view?usp=sharing)
 
-## 🚀 Features & Architecture
+## Features & Architecture
 
 This application consists of a **FastAPI** backend powering the AI analysis and a **Streamlit** frontend dashboard for visualizing the narrative intelligence.
 
